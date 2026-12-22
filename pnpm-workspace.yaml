@@ -5,3 +5,7 @@ minimumReleaseAgeExclude:
   - '@vitest/mocker@5.0.2'
   - '@vitest/spy@5.0.2'
   - vitest@5.0.2
+# js-beautify (via @vue/test-utils) still pins vulnerable glob/minimatch ranges; dev-only
+overrides:
+  js-beautify>glob: ^14.0.9
+  editorconfig>minimatch: ^11.0.21
