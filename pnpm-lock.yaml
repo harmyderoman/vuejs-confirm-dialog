@@ -201,8 +201,8 @@ importers:
         specifier: ^20.14.5
         version: 20.14.5
       pnpm:
-        specifier: ^7.33.6
-        version: 7.33.7
+        specifier: ^10.34.5
+        version: 10.34.10
       prettier:
         specifier: ^3.9.9
         version: 3.9.9
@@ -1218,9 +1218,9 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  pnpm@7.33.7:
-    resolution: {integrity: sha512-ev4kEGQrOcaY30baTOXHIxpczjYGmNafjPj0IlfUCz5D8jEFOwe43oSf1P+/SnH/V7g1E3d3o1I4jz09p0cgDg==}
-    engines: {node: '>=14.6'}
+  pnpm@10.34.10:
+    resolution: {integrity: sha512-0/VP2B0ZRYbSINWus5ieYnqjzQrYomFiuuKkpuCkF41emQVtjTP2MDSwYz2pQsf1n4Q7q6Nxapg3qCbJqqAeSg==}
+    engines: {node: '>=18.12'}
     hasBin: true
 
   postcss-selector-parser@7.1.6:
@@ -2418,7 +2418,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  pnpm@7.33.7: {}
+  pnpm@10.34.10: {}
 
   postcss-selector-parser@7.1.6:
     dependencies:
